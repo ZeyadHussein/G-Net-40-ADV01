@@ -267,12 +267,26 @@
             The keyword used is 'in'.
             */
 
-//public interface IContravariant<in T>
-//        {
-//            void Set(T value);
-//        }
-        #endregion
+            //public interface IContravariant<in T>
+            //        {
+            //            void Set(T value);
+            //        }
+            #endregion
 
+            #region Q17
+            /*
+            Q17: Difference between covariance and contravariance.
+
+            Covariance:
+            Uses 'out'
+            Used for return types.
+
+            Contravariance:
+            Uses 'in'
+            Used for input parameters.
+            */
+            #endregion
+
+        }
     }
-}
 }
