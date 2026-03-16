@@ -129,13 +129,27 @@
             The struct constraint restricts the type to value types only.
             */
 
-public static void PrintValue<T>(T value) where T : struct
-        {
-            Console.WriteLine(value);
+            //public static void PrintValue<T>(T value) where T : struct
+            //        {
+            //            Console.WriteLine(value);
+            //        }
+            #endregion
+
+            #region Q8
+            /*
+            Q8: What is the 'class' constraint?
+
+            Answer:
+            The class constraint restricts the type to reference types only.
+            */
+
+            //public static void PrintReference<T>(T obj) where T : class
+            //        {
+            //            Console.WriteLine(obj);
+            //        }
+            #endregion
+
+
         }
-        #endregion
-
-
     }
-}
 }
