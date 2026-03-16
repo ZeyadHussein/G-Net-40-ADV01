@@ -286,7 +286,24 @@
             Used for input parameters.
             */
             #endregion
+            #region Q18
+            /*
+            Q18: How do static members work in generic types?
 
-        }
+            Answer:
+            Static members are separate for each generic type.
+
+            Example:
+            GenericClass<int> has its own static value.
+            GenericClass<string> has another static value.
+            */
+
+//public class GenericClass<T>
+//        {
+//            public static int Counter;
+//        }
+        #endregion
+
     }
+}
 }
