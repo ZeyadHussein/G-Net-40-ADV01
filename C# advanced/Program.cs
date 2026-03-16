@@ -106,6 +106,21 @@
             //            return a.CompareTo(b) > 0 ? a : b;
             //        }
             #endregion
+            #region Q6
+            /*
+            Q6: What is a generic interface? Write IRepository<T>.
+
+            Answer:
+            A generic interface defines operations using a generic type parameter.
+            */
+
+            //public interface IRepository<T>
+            //        {
+            //            void Add(T item);
+            //            void Remove(T item);
+            //            T Get(int id);
+            //        }
+            #endregion
 
 
         }
