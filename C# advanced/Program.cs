@@ -4,7 +4,42 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            #region Question 1
+            /*
+            Q1: What is a generic class? Why use generics?
+
+            Answer:
+
+            A generic class is a class that can work with different data types by using
+            a type parameter (usually written as T). The actual data type is specified
+            when the class is used.
+
+            Example:
+            List<int>, List<string>, Dictionary<int,string>
+
+            Why we use Generics:
+            1. Code Reusability – one class can work with many data types.
+            2. Type Safety – prevents type casting errors at compile time.
+            3. Better Performance – avoids boxing and unboxing operations.
+            4. Cleaner and more maintainable code.
+
+            Example of a Generic Class:
+            */
+            //public class Box<T>
+            //        {
+            //            public T Value;
+
+            //            public void SetValue(T value)
+            //            {
+            //                Value = value;
+            //            }
+
+            //            public T GetValue()
+            //            {
+            //                return Value;
+            //            }
+            //        }
+            #endregion
         }
     }
 }
