@@ -312,17 +312,51 @@
             // You can specify the type parameter when inheriting.
             // Example:
 
-//public class BaseClass<T>
-//        {
-//            public T Data;
-//        }
+            //public class BaseClass<T>
+            //        {
+            //            public T Data;
+            //        }
 
-//        public class DerivedClass : BaseClass<int>
-//        {
+            //        public class DerivedClass : BaseClass<int>
+            //        {
 
-//        }
-        #endregion
+            //        }
+            #endregion
 
+
+            #region Q20
+            /*
+            Q20: Create a generic Cache<TKey,TValue>.
+            */
+
+            //public class Cache<TKey, TValue>
+            //        {
+            //            private Dictionary<TKey, TValue> storage = new Dictionary<TKey, TValue>();
+
+            //            public void Add(TKey key, TValue value)
+            //            {
+            //                storage[key] = value;
+            //            }
+
+            //            public TValue Get(TKey key)
+            //            {
+            //                if (storage.ContainsKey(key))
+            //                    return storage[key];
+
+            //                return default;
+            //            }
+
+            //            public void Remove(TKey key)
+            //            {
+            //                storage.Remove(key);
+            //            }
+
+            //            public bool Contains(TKey key)
+            //            {
+            //                return storage.ContainsKey(key);
+            //            }
+            //        }
+            #endregion
+        }
     }
-}
 }
