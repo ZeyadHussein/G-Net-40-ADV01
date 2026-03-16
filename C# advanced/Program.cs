@@ -149,6 +149,20 @@
             //        }
             #endregion
 
+            #region Q9
+            /*
+            Q9: What is the 'new()' constraint?
+
+            Answer:
+            It requires that the type has a parameterless constructor.
+            */
+
+            //public static T CreateObject<T>() where T : new()
+            //        {
+            //            return new T();
+            //        }
+            #endregion
+
 
         }
     }
