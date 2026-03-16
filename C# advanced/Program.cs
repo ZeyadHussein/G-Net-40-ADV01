@@ -196,10 +196,27 @@
             Q12: How do you apply multiple constraints?
             */
 
-//public static void Example<T>(T obj)
-//    where T : Animal, IComparable, new()
+            //public static void Example<T>(T obj)
+            //    where T : Animal, IComparable, new()
+            //        {
+            //            T instance = new T();
+            //        }
+            #endregion
+            #region Q13
+            /*
+            Q13: What does the 'default' keyword do in generics?
+
+            Answer:
+            default returns the default value of a type.
+
+            int -> 0
+            bool -> false
+            reference type -> null
+            */
+
+//public static T GetDefault<T>()
 //        {
-//            T instance = new T();
+//            return default;
 //        }
         #endregion
 
