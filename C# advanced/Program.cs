@@ -298,9 +298,28 @@
             GenericClass<string> has another static value.
             */
 
-//public class GenericClass<T>
+            //public class GenericClass<T>
+            //        {
+            //            public static int Counter;
+            //        }
+            #endregion
+
+            #region Q19
+            /*
+            Q19: How can you inherit from a generic class?
+
+            */
+            // You can specify the type parameter when inheriting.
+            // Example:
+
+//public class BaseClass<T>
 //        {
-//            public static int Counter;
+//            public T Data;
+//        }
+
+//        public class DerivedClass : BaseClass<int>
+//        {
+
 //        }
         #endregion
 
