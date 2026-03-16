@@ -258,6 +258,21 @@
             //        }
             #endregion
 
-        }
+            #region Q16
+            /*
+            Q16: What is contravariance?
+
+            Answer:
+            Contravariance allows using a less derived type.
+            The keyword used is 'in'.
+            */
+
+//public interface IContravariant<in T>
+//        {
+//            void Set(T value);
+//        }
+        #endregion
+
     }
+}
 }
