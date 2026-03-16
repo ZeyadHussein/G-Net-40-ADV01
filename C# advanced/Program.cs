@@ -162,6 +162,16 @@
             //            return new T();
             //        }
             #endregion
+            #region Q10
+            /*
+            Q10: What is the interface constraint?
+            */
+
+            //public static void Compare<T>(T a, T b) where T : IComparable
+            //        {
+            //            Console.WriteLine(a.CompareTo(b));
+            //        }
+            #endregion
 
 
         }
