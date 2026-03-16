@@ -172,7 +172,24 @@
             //            Console.WriteLine(a.CompareTo(b));
             //        }
             #endregion
+            #region Q11
+            /*
+            Q11: What is the base class constraint?
+            */
 
+            //public class Animal
+            //        {
+            //            public void Speak()
+            //            {
+            //                Console.WriteLine("Animal speaking");
+            //            }
+            //        }
+
+            //        public static void ShowAnimal<T>(T animal) where T : Animal
+            //        {
+            //            animal.Speak();
+            //        }
+            #endregion
 
         }
     }
