@@ -191,6 +191,18 @@
             //        }
             #endregion
 
-        }
+            #region Q12
+            /*
+            Q12: How do you apply multiple constraints?
+            */
+
+//public static void Example<T>(T obj)
+//    where T : Animal, IComparable, new()
+//        {
+//            T instance = new T();
+//        }
+        #endregion
+
     }
+}
 }
