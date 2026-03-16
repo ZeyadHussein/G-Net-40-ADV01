@@ -61,6 +61,27 @@
             //        }
             #endregion
 
+            #region Question 3
+            /*
+            Q3: What are multiple type parameters? Write Pair<TKey, TValue>.
+
+            Answer:
+            Multiple type parameters allow a generic class to work with more than one type.
+            */
+
+            //public class Pair<TKey, TValue>
+            //        {
+            //            public TKey Key;
+            //            public TValue Value;
+
+            //            public Pair(TKey key, TValue value)
+            //            {
+            //                Key = key;
+            //                Value = value;
+            //            }
+            //        }
+            #endregion
+
         }
     }
 }
