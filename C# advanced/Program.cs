@@ -81,6 +81,22 @@
             //            }
             //        }
             #endregion
+            #region Question 4
+            /*
+            Q4: What is a generic method? Write Swap<T> method.
+
+            Answer:
+            A generic method allows using type parameters in a method.
+            */
+
+            //public static void Swap<T>(ref T a, ref T b)
+            //        {
+            //            T temp = a;
+            //            a = b;
+            //            b = temp;
+            //        }
+            #endregion
+
 
         }
     }
