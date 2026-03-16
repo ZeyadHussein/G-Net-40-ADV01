@@ -121,8 +121,21 @@
             //            T Get(int id);
             //        }
             #endregion
+            #region Q7
+            /*
+            Q7: What is the 'struct' constraint?
 
+            Answer:
+            The struct constraint restricts the type to value types only.
+            */
 
+public static void PrintValue<T>(T value) where T : struct
+        {
+            Console.WriteLine(value);
         }
+        #endregion
+
+
     }
+}
 }
