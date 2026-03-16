@@ -225,26 +225,39 @@
             Q14: Write a SafeList<T> that returns default when index is invalid.
             */
 
-//public class SafeList<T>
-//        {
-//            private List<T> items = new List<T>();
+            //public class SafeList<T>
+            //        {
+            //            private List<T> items = new List<T>();
 
-//            public void Add(T item)
-//            {
-//                items.Add(item);
-//            }
+            //            public void Add(T item)
+            //            {
+            //                items.Add(item);
+            //            }
 
-//            public T Get(int index)
-//            {
-//                if (index < 0 || index >= items.Count)
-//                    return default;
+            //            public T Get(int index)
+            //            {
+            //                if (index < 0 || index >= items.Count)
+            //                    return default;
 
-//                return items[index];
-//            }
-//        }
-        #endregion
+            //                return items[index];
+            //            }
+            //        }
+            #endregion
+            #region Q15
+            /*
+            Q15: What is covariance?
 
+            Answer:
+            Covariance allows using a more derived type.
+            The keyword used is 'out'.
+            */
 
+            //public interface ICovariant<out T>
+            //        {
+            //            T Get();
+            //        }
+            #endregion
+
+        }
     }
-}
 }
